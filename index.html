@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Something Special 💌</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <!-- SCENE 1: Envelope -->
+  <section class="scene active" id="scene1">
+    <h1>I have something special for you 💖 </h1>
+
+  <div class="envelope" id="envelope" onclick="openEnvelope()">
+  <div class="body">
+    <div class="heart-icon">💖</div>
+  </div>
+  <p>Tap to open</p>
+</div>
+
+  </section>
+
+  <!-- SCENE 2: Question -->
+  <section class="scene" id="scene2">
+    <h1>Will you be my valentine? 💘</h1>
+    <p>I’m a little nervous asking this…</p>
+
+   <div class="heart"></div>
+
+
+    <div class="buttons">
+      <button class="yes" onclick="sayYes()">Yes 💖</button>
+      <button class="no" id="noBtn" onmouseover="moveNo()">No 😭</button>
+    </div>
+  </section>
+
+  <!-- SCENE 3: Final -->
+  <section class="scene" id="scene3">
+    <h1>Yayyy 🥹🌹</h1>
+
+    <img src="images/rose.avif" alt="Rose" class="rose">
+
+    <p>
+      I knew you’d pick yes 💖<br><br>
+      By choosing yes, you’ve officially accepted to be my Valentine.<br>
+      That means love, care, laughs, and intentional moments with me ✨<br><br>
+    </p>
+
+  <script src="script.js"></script>
+</body>
+</html>
